@@ -1,0 +1,22 @@
+/*
+1、前端八股文
+https://www.nowcoder.com/exam/interview/91967689/test?paperId=63829705&jobs=%5B11201%5D&order=0
+2、vue八股文
+https://www.nowcoder.com/exam/interview/91968044/test?paperId=63829634&jobs=%5B11201%5D&order=0
+3、笔试真题：
+https://www.nowcoder.com/exam/company?questionJobId=10&subTabName=written_page
+4、专项练习：
+数据结构
+基础算法
+https://www.nowcoder.com/exam/intelligent?questionJobId=10&subTabName=intelligent_page&tagId=21000
+javascript
+html
+CSS
+加密和安全
+react
+vue
+devops
+https://www.nowcoder.com/exam/intelligent?questionJobId=10&subTabName=intelligent_page&tagId=21004
+5、ai模拟面试：
+https://www.nowcoder.com/interview/center?jobId=11226&query=%E5%89%8D%E7%AB%AF%E5%B7%A5%E7%A8%8B%E5%B8%88
+ */
